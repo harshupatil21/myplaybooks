@@ -1,0 +1,9 @@
+---
+- name: my test book
+  hosts: all
+  become: true
+  tasks:
+    - name: delete a directory
+      file:
+        path: /home/ans/dir3
+        state: absent

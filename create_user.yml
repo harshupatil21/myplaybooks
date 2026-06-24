@@ -1,0 +1,7 @@
+---
+- name: this is to create a user
+  hosts: all
+  become: true
+  tasks:
+  - name: creating a user harshu
+    user: name=harshu

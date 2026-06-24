@@ -1,0 +1,11 @@
+---
+- name: my testbook
+  hosts: all
+  become: true
+  tasks:
+    - name: copy a file
+      copy:
+        src: /home/ans/index.html
+        dest: /home/ans
+        mode: 0600
+        owner: harshu
